@@ -7,3 +7,7 @@ But it's not just an alarm clock with an RTC (DS1307). It will also:
 * synchronise date and time with the DCF77 clock
 * and ...<br>
   &nbsp;&nbsp;&nbsp;show the weatherforcast for the coming 4 days transmitted with this same dcf77 signal.
+
+![Hardware](https://github.com/FroggySoft/AlarmClock/blob/master/Doc/hardware.jpg)
+
+![screenshot](https://github.com/FroggySoft/AlarmClock/blob/master/Doc/screen.jpg)
